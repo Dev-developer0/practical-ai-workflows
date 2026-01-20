@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beginner Guide to AI Email Automation - Practical AI Workflows</title>
+  <meta name="description" content="A step-by-step beginner guide on using AI to draft emails faster, with tips on when to use it and important limitations." />
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom mb-4">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary h3 mb-0" href="index.html">Practical AI Workflows</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="privacy.html">Privacy Policy</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="terms.html">Terms</a>
+          </li>
+        </ul>
+
+        <!-- Search Bar in Navbar -->
+        <div class="navbar-search ms-3">
+          <div class="input-group">
+            <input type="search" class="form-control form-control-sm" id="searchInput" placeholder="Search articles..." autocomplete="off">
+            <span class="input-group-text" id="searchButton">
+              <i class="bi bi-search"></i>
+            </span>
+          </div>
+          <div id="searchSuggestions" class="search-suggestions"></div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <div class="row">
+      <!-- Main Content -->
+      <div class="col-lg-8">
+        <section class="mb-5">
+          <h2 class="display-5 fw-bold text-primary mb-4">Beginner Guide: Using AI to Automate Email Drafts</h2>
+          <p class="lead text-muted mb-4">If you're new to AI tools, starting with something simple like drafting emails can be a good way to see how they work without feeling overwhelmed. This guide walks through a basic workflow for using AI to help write emails, based on what I've found useful in my own routine.</p>
+
+          <h3 class="h2 fw-bold text-secondary mb-3">Step 1: Choose a Simple AI Tool</h3>
+          <p class="mb-4">For beginners, I recommend starting with free, accessible tools like ChatGPT or similar text-based AI assistants. These are easy to use and don't require any setup. Just go to their website and create a free account if needed.</p>
+
+          <h3 class="h2 fw-bold text-secondary mb-3">Step 2: Prepare Your Email Details</h3>
+          <p class="mb-3">Before asking the AI, think about what you want to say. Jot down key points like:</p>
+          <ul class="list-unstyled ms-3">
+            <li class="mb-2 d-flex align-items-start">
+              <i class="bi bi-arrow-right text-primary me-2 mt-1"></i>
+              <span>Who the email is to (e.g., a colleague, client)</span>
+            </li>
+            <li class="mb-2 d-flex align-items-start">
+              <i class="bi bi-arrow-right text-primary me-2 mt-1"></i>
+              <span>The main purpose (e.g., requesting information, following up)</span>
+            </li>
+            <li class="mb-2 d-flex align-items-start">
+              <i class="bi bi-arrow-right text-primary me-2 mt-1"></i>
+              <span>Any specific details to include (dates, names, etc.)</span>
+            </li>
+            <li class="mb-0 d-flex align-items-start">
+              <i class="bi bi-arrow-right text-primary me-2 mt-1"></i>
+              <span>The tone you want (professional, friendly, etc.)</span>
+            </li>
+          </ul>
+          <p class="mb-4">This helps the AI generate something relevant.</p>
+
+          <h3 class="h2 fw-bold text-secondary mb-3">Step 3: Craft a Clear Prompt</h3>
+          <p class="mb-4">Give the AI a simple instruction. For example: "Write a professional email to my boss requesting a meeting next week to discuss the project update. Include that I'm available on Tuesday or Wednesday."</p>
+          <p class="mb-4">Keep it straightforward—AI works better with clear, concise requests.</p>
+
+          <h3 class="h2 fw-bold text-secondary mb-3">Step 4: Review and Edit the Draft</h3>
+          <p class="mb-4">The AI will give you a draft. Read it carefully. Does it make sense? Is the tone right? Add or change anything to make it sound like you. For instance, AI might use formal language when you prefer casual, or miss inside jokes.</p>
+          <p class="mb-4">This step is crucial—never send an AI-generated email without checking it.</p>
+
+          <h3 class="h2 fw-bold text-secondary mb-3">Step 5: Send and Learn</h3>
+          <p class="mb-4">Once you're happy with it, send the email. Over time, you'll get better at prompting the AI and spotting what needs tweaking.</p>
+
+          <h3 class="h2 fw-bold text-secondary mb-3">When Not to Use AI for Emails</h3>
+          <p class="mb-3">AI is great for routine messages, but not everything. Avoid using it for:</p>
+          <ul class="list-unstyled ms-3">
+            <li class="mb-2 d-flex align-items-start">
+              <i class="bi bi-x-circle text-danger me-2 mt-1"></i>
+              <span>Personal or emotional emails where nuance matters</span>
+            </li>
+            <li class="mb-2 d-flex align-items-start">
+              <i class="bi bi-x-circle text-danger me-2 mt-1"></i>
+              <span>Sensitive topics like layoffs or complaints</span>
+            </li>
+            <li class="mb-0 d-flex align-items-start">
+              <i class="bi bi-x-circle text-danger me-2 mt-1"></i>
+              <span>Situations requiring deep empathy or creativity</span>
+            </li>
+          </ul>
+          <p class="mb-4">In these cases, writing manually ensures the message feels genuine.</p>
+
+          <h3 class="h2 fw-bold text-secondary mb-3">Privacy Considerations</h3>
+          <p class="mb-4">If you're using online AI tools, be aware that your prompts might be stored or used to train the model. Don't include confidential information. For more privacy, look into local AI tools if available, but they're often more complex for beginners.</p>
+
+          <h3 class="h2 fw-bold text-secondary mb-3">Final Thoughts</h3>
+          <p class="mb-4">This workflow has saved me time on repetitive emails, but it's not a replacement for thinking. Start small, experiment, and adjust as you go. If it doesn't feel right, stick to writing manually—there's no rush.</p>
+          <p class="mb-0">This guide is based on my personal experience using AI tools for everyday tasks. I update workflows when tools or best practices change.</p>
+        </section>
+
+        <section class="text-center">
+          <a href="index.html" class="btn btn-primary btn-lg px-4 py-2">Back to Home</a>
+        </section>
+      </div>
+
+      <!-- Sidebar Navigation -->
+      <div class="col-lg-4">
+        <div class="article-sidebar">
+          <h4><i class="bi bi-list-ul me-2"></i>Explore Articles</h4>
+          <ul class="article-nav-list">
+            <li><a href="beginner-guide.html" class="current-article">Email Automation Guide</a></li>
+            <li><a href="meeting-summaries.html">Meeting Summaries</a></li>
+            <li><a href="content-creation.html">Content Creation</a></li>
+            <li><a href="data-analysis.html">Data Analysis</a></li>
+            <li><a href="social-media.html">Social Media Management</a></li>
+            <li><a href="customer-service.html">Customer Service</a></li>
+            <li><a href="project-management.html">Project Management</a></li>
+            <li><a href="learning.html">Learning & Studying</a></li>
+            <li><a href="creative-tasks.html">Creative Tasks</a></li>
+            <li><a href="personal-finance.html">Personal Finance</a></li>
+            <li><a href="travel-planning.html">Travel Planning</a></li>
+            <li><a href="cooking-recipes.html">Cooking & Recipes</a></li>
+            <li><a href="task-planning.html">Task Planning</a></li>
+            <li><a href="ai-mistakes.html">AI Mistakes to Avoid</a></li>
+            <li><a href="research-summaries.html">Research Summaries</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-light border-top py-4 mt-5">
+    <div class="container">
+      <div class="row justify-content-center text-center">
+        <div class="col-lg-8">
+          <p class="mb-3 text-muted">© Practical AI Workflows. Educational content only.</p>
+          <div class="d-flex justify-content-center gap-4 flex-wrap">
+            <a href="about.html" class="text-decoration-none text-muted">About</a>
+            <a href="contact.html" class="text-decoration-none text-muted">Contact</a>
+            <a href="privacy.html" class="text-decoration-none text-muted">Privacy Policy</a>
+            <a href="terms.html" class="text-decoration-none text-muted">Terms</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Search JS -->
+  <script src="search.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI for Meeting Summaries - Practical AI Workflows</title>
+  <meta name="description" content="How to use AI tools to automatically summarize meetings, capture key points, and create actionable notes without manual transcription." />
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom mb-4">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary h3 mb-0" href="index.html">Practical AI Workflows</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="privacy.html">Privacy Policy</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="terms.html">Terms</a>
+          </li>
+        </ul>
+
+        <!-- Search Bar in Navbar -->
+        <div class="navbar-search ms-3">
+          <div class="input-group">
+            <input type="search" class="form-control form-control-sm" id="searchInput" placeholder="Search articles..." autocomplete="off">
+            <span class="input-group-text" id="searchButton">
+              <i class="bi bi-search"></i>
+            </span>
+          </div>
+          <div id="searchSuggestions" class="search-suggestions"></div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <div class="row">
+      <!-- Main Content -->
+      <div class="col-lg-8">
+        <section class="mb-5">
+          <h2 class="display-5 fw-bold text-primary mb-4">Using AI for Meeting Summaries</h2>
+          <p class="lead text-muted mb-4">Meetings can generate a lot of discussion, but turning that into actionable notes often takes more time than the meeting itself. AI tools can help capture key points, decisions, and action items automatically.</p>
+
+          <h3 class="h4 fw-bold text-primary mb-3">The Basic Workflow</h3>
+          <p class="mb-4">Most AI tools can transcribe audio and summarize it, but the key is knowing what to ask for. Instead of just "summarize this meeting," try prompts like:</p>
+          <ul class="mb-4">
+            <li>"Extract key decisions, action items with owners, and follow-up dates from this meeting transcript"</li>
+            <li>"Summarize the main discussion points and identify any unresolved questions"</li>
+            <li>"Create a bullet-point list of commitments made by each participant"</li>
+          </ul>
+
+          <h3 class="h4 fw-bold text-primary mb-3">When It Works Best</h3>
+          <p class="mb-4">This approach works well for:</p>
+          <ul class="mb-4">
+            <li>Regular team meetings with clear agendas</li>
+            <li>Client calls where you need to remember specific details</li>
+            <li>Brainstorming sessions with lots of ideas to capture</li>
+          </ul>
+
+          <h3 class="h4 fw-bold text-primary mb-3">Important Limitations</h3>
+          <p class="mb-4">AI summaries are good at capturing explicit statements but can miss:</p>
+          <ul class="mb-4">
+            <li>Context and unspoken assumptions</li>
+            <li>Emotional tone and group dynamics</li>
+            <li>Complex technical discussions requiring deep expertise</li>
+          </ul>
+
+          <h3 class="h4 fw-bold text-primary mb-3">Privacy Considerations</h3>
+          <p class="mb-4">Meeting content often includes sensitive information. Always:</p>
+          <ul class="mb-4">
+            <li>Use tools that don't store your data permanently</li>
+            <li>Avoid discussing confidential topics if unsure about security</li>
+            <li>Review AI-generated summaries before sharing them</li>
+          </ul>
+
+          <div class="alert alert-info" role="alert">
+            <strong>Pro tip:</strong> Record the meeting audio separately, then feed it to the AI tool. This gives you more control over what gets processed and allows you to edit the transcript if needed.
+          </div>
+        </section>
+
+        <section class="text-center">
+          <a href="index.html" class="btn btn-primary btn-lg px-4 py-2">Back to Home</a>
+        </section>
+      </div>
+
+      <!-- Sidebar Navigation -->
+      <div class="col-lg-4">
+        <div class="article-sidebar">
+          <h4><i class="bi bi-list-ul me-2"></i>Explore Articles</h4>
+          <ul class="article-nav-list">
+            <li><a href="beginner-guide.html">Email Automation Guide</a></li>
+            <li><a href="meeting-summaries.html" class="current-article">Meeting Summaries</a></li>
+            <li><a href="content-creation.html">Content Creation</a></li>
+            <li><a href="data-analysis.html">Data Analysis</a></li>
+            <li><a href="social-media.html">Social Media Management</a></li>
+            <li><a href="customer-service.html">Customer Service</a></li>
+            <li><a href="project-management.html">Project Management</a></li>
+            <li><a href="learning.html">Learning & Studying</a></li>
+            <li><a href="creative-tasks.html">Creative Tasks</a></li>
+            <li><a href="personal-finance.html">Personal Finance</a></li>
+            <li><a href="travel-planning.html">Travel Planning</a></li>
+            <li><a href="cooking-recipes.html">Cooking & Recipes</a></li>
+            <li><a href="task-planning.html">Task Planning</a></li>
+            <li><a href="ai-mistakes.html">AI Mistakes to Avoid</a></li>
+            <li><a href="research-summaries.html">Research Summaries</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-light border-top py-4 mt-5">
+    <div class="container">
+      <div class="row justify-content-center text-center">
+        <div class="col-lg-8">
+          <p class="mb-3 text-muted">© Practical AI Workflows. Educational content only.</p>
+          <div class="d-flex justify-content-center gap-4 flex-wrap">
+            <a href="about.html" class="text-decoration-none text-muted">About</a>
+            <a href="contact.html" class="text-decoration-none text-muted">Contact</a>
+            <a href="privacy.html" class="text-decoration-none text-muted">Privacy Policy</a>
+            <a href="terms.html" class="text-decoration-none text-muted">Terms</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Search JS -->
+  <script src="search.js"></script>
+</body>
+</html>
